@@ -1,0 +1,10 @@
+name: ara3408
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Herbs Soil Mixer — mixes soil for herb pots by volume: compost, drainage material, base soil and cost (ARA 3408, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3408:
+    main: src/main.cr
